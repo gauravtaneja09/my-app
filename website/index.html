@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Gaurav Taneja</title>
-<meta name="description" content="Websites for local businesses in Oxford and Oxfordshire. Fast, mobile-friendly sites that help customers find you, call you and book with you. Free, no-obligation website chat.">
-<meta property="og:title" content="Gaurav Taneja · Websites for local businesses">
-<meta property="og:description" content="Fast, mobile-friendly websites that bring local customers through the door.">
+<meta name="description" content="Gaurav Taneja, IT Architect in Oxford, UK. 12+ years building systems for banks, governments and global brands, plus modern websites and web apps.">
+<meta property="og:title" content="Gaurav Taneja, IT Architect">
+<meta property="og:description" content="I build digital things that work beautifully: enterprise systems, websites and web apps.">
 <meta property="og:type" content="website">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232448ff'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='%23ffd84d'%3EGT%3C/text%3E%3C/svg%3E">
@@ -14,9 +14,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion: a friendly, confident landing page for local business owners
-   IDEA the high street getting online: the page shows the product, real-looking small-business sites
-   PICTURE a browser + phone showing a sample bakery site on a sunny field, with a new-enquiry card popping in
+/* VOICE occasion: a friendly, confident personal brand site
+   IDEA show the range of work: a small-business website and an enterprise workflow side by side
+   PICTURE a browser + phone showing a concept bakery site on a sunny field, with a workflow card
    COLOUR white ground, ink #14172b, sunshine #ffd84d field, action blue #2448ff
    TYPE Plus Jakarta Sans 800 display, 400-600 text
    LAYOUT laptop: headline and CTA left, sunny stage with mockups right bleeding to the edge; phone: headline, CTA, stage */
@@ -91,8 +91,16 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
 .ping .dot{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#1fbf6a;color:#fff;font-weight:800}
 .ping b{display:block;font-size:14px}
 .ping span{color:var(--soft);font-size:13px;line-height:1.35;display:block}
+.flow{position:absolute;z-index:4;left:4%;bottom:9%;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:12px 14px;box-shadow:6px 6px 0 var(--ink);font-size:13px;animation:pop .6s .8s both cubic-bezier(.2,1.4,.4,1)}
+.flow b{display:block;font-size:14px;margin-bottom:8px}
+.fs{display:flex;gap:6px;align-items:center}
+.fs span{border-radius:999px;padding:4px 10px;font-weight:600;background:var(--mist);color:var(--soft);white-space:nowrap}
+.fs .on{background:#dff7ea;color:#11804a}
+.fs .cur{background:var(--blue);color:#fff}
+.proj{background:#fff;border-color:var(--ink)}
+.role{align-self:flex-start;justify-self:start;background:var(--sun);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700}
 @keyframes pop{from{opacity:0;transform:translateY(16px) scale(.9)}to{opacity:1;transform:none}}
-@media(max-width:600px){.stage{min-height:400px}.browser{left:16px;right:16px;top:28px}.phone{width:132px;right:16px;bottom:22px}.phone h5{font-size:13px}.ping{left:16px;bottom:30px;max-width:200px}.bk .cards{display:none}.bk nav em{display:none}}
+@media(max-width:600px){.stage{min-height:400px}.browser{left:16px;right:16px;top:28px}.phone{width:132px;right:16px;bottom:22px}.phone h5{font-size:13px}.flow{left:16px;bottom:30px}.fs span{padding:3px 8px;font-size:12px}.bk .cards{display:none}.bk nav em{display:none}}
 /* for */
 .for{background:var(--ink);color:#fff;padding-block:22px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .for .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px}
@@ -194,7 +202,7 @@ footer .logo{color:#fff}
 footer ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
 footer a{color:#fff;text-decoration:none}
 footer a:hover{text-decoration:underline}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ping{animation:none}.btn,.feat{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.flow{animation:none}.btn,.feat{transition:none}}
 </style>
 </head>
 <body>
@@ -203,29 +211,27 @@ footer a:hover{text-decoration:underline}
   <div class="wrap">
     <a class="logo" href="#top"><b>GT</b>Gaurav Taneja</a>
     <ul>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#packages">Packages</a></li>
-      <li><a href="#how">How it works</a></li>
+      <li><a href="#services">What I do</a></li>
+      <li><a href="#work">Work</a></li>
       <li><a href="#about">About</a></li>
-      <li><a href="#faq">FAQ</a></li>
     </ul>
-    <a class="btn go" href="#contact">Free website chat</a>
+    <a class="btn go" href="#contact">Get in touch</a>
   </div>
 </nav>
 
 <header class="hero" id="top">
   <div class="copy band">
-    <span class="pill"><i></i>Now taking on local businesses in Oxfordshire</span>
-    <h1>Websites that bring <span>local customers</span> through your door</h1>
-    <p class="lead">I design and build fast, good-looking websites for cafés, salons, trades and independent shops, so people nearby can find you, trust you and get in touch.</p>
+    <span class="pill"><i></i>IT Architect based in Oxford, UK</span>
+    <h1>I build digital things that <span>work beautifully</span></h1>
+    <p class="lead">I'm Gaurav. For over 12 years I've designed and delivered systems for banks, governments and global brands. I also design and build modern websites and web apps that are fast, clear and easy to use.</p>
     <div class="ctas">
-      <a class="btn go" href="#contact">Get a free website chat</a>
-      <a class="btn" href="#packages">See packages</a>
+      <a class="btn go" href="#contact">Get in touch</a>
+      <a class="btn" href="#work">See my work</a>
     </div>
     <div class="trust">
-      <span><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#1fbf6a"/><path d="M5.5 10.5l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>No jargon</span>
-      <span><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#1fbf6a"/><path d="M5.5 10.5l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Fixed price, agreed up front</span>
-      <span><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#1fbf6a"/><path d="M5.5 10.5l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>You own your site</span>
+      <span><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#1fbf6a"/><path d="M5.5 10.5l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>12+ years in tech</span>
+      <span><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#1fbf6a"/><path d="M5.5 10.5l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Certified Lead System Architect</span>
+      <span><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#1fbf6a"/><path d="M5.5 10.5l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Worked in 4 countries</span>
     </div>
   </div>
 
@@ -259,63 +265,35 @@ footer a:hover{text-decoration:underline}
         </div>
       </div>
     </div>
-    <div class="ping"><span class="dot">✓</span><div><b>New enquiry</b><span>Birthday cake for Saturday, 20 people</span></div></div>
+    <div class="flow">
+      <b>Case workflow</b>
+      <div class="fs"><span class="on">Received</span><span class="on">Verified</span><span class="cur">Approved</span></div>
+    </div>
   </div>
 </header>
-
-<div class="for">
-  <div class="wrap">
-    <p>Made for</p>
-    <span>Cafés and restaurants</span><span>Salons and barbers</span><span>Trades and home services</span><span>Clinics and therapists</span><span>Shops and boutiques</span><span>Gyms and studios</span>
-  </div>
-</div>
 
 <main>
 <section class="band" id="services">
   <div class="wrap">
     <div class="head">
-      <h2>Everything a local business website needs</h2>
-      <p class="lead">Not just a pretty page. Each site is built to turn visitors into calls, bookings and walk-ins.</p>
+      <h2>What I do</h2>
+      <p class="lead">From large enterprise platforms to a small business's first website, I care about the same things: clear design, solid engineering and something people actually enjoy using.</p>
     </div>
     <div class="grid3" id="features"></div>
   </div>
 </section>
 
-<section class="band pk" id="packages">
+<section class="band pk" id="work">
   <div class="wrap">
     <div class="head">
-      <h2>Simple packages</h2>
-      <p class="lead">Pick a starting point. After a quick chat I'll give you one fixed price, with no surprises later.</p>
+      <h2>Selected work</h2>
+      <p class="lead">A few projects I've led.</p>
     </div>
-    <div class="pkgs">
-      <article class="pkg">
-        <h3>Starter</h3>
-        <p class="for-who">A clean one-page site to get you found and contacted.</p>
-        <ul><li>One-page website, mobile-ready</li><li>Contact form and click-to-call</li><li>Google Maps and opening hours</li><li>Basic Google set-up</li></ul>
-        <a class="btn" href="#contact" data-pkg="Starter">Ask about Starter</a>
-      </article>
-      <article class="pkg star">
-        <span class="tagline">Most popular</span>
-        <h3>Business</h3>
-        <p class="for-who">A full site with room for your services, menu or gallery.</p>
-        <ul><li>Up to 6 pages</li><li>Online booking or enquiry forms</li><li>Google Business Profile set-up</li><li>Local SEO so nearby customers find you</li><li>Reviews and photo gallery</li></ul>
-        <a class="btn" href="#contact" data-pkg="Business">Ask about Business</a>
-      </article>
-      <article class="pkg">
-        <h3>Care plan</h3>
-        <p class="for-who">Already have a site, or want someone to look after it?</p>
-        <ul><li>Hosting, security and backups</li><li>Small content updates each month</li><li>Speed and health checks</li><li>Help whenever you need it</li></ul>
-        <a class="btn" href="#contact" data-pkg="Care plan">Ask about Care plan</a>
-      </article>
-    </div>
-  </div>
-</section>
+    <div class="grid3" id="projects"></div>
 
-<section class="band" id="work">
-  <div class="wrap">
-    <div class="head">
-      <h2>Designed around your business</h2>
-      <p class="lead">Every business is different, so every site looks different. Here are a few styles to give you a feel.</p>
+    <div class="head" style="margin-top:72px">
+      <h2 style="font-size:clamp(26px,3vw,34px)">Website design explorations</h2>
+      <p class="lead">Concept designs showing the kind of websites I build for small businesses.</p>
     </div>
     <div class="concepts">
       <div class="cc">
@@ -324,15 +302,15 @@ footer a:hover{text-decoration:underline}
             <svg viewBox="0 0 120 100" preserveAspectRatio="xMaxYMid meet"><circle cx="86" cy="50" r="38" fill="#ffd84d"/><g stroke="#1d1d22" stroke-width="5" fill="none" stroke-linecap="round"><circle cx="70" cy="66" r="9"/><circle cx="96" cy="66" r="9"/><path d="M76 59 L100 28"/><path d="M90 59 L66 28"/></g></svg>
             <strong>Fade Street Barbers</strong><small>Walk-ins welcome. Book online in seconds.</small><b style="background:#ffd84d;color:#1d1d22">Book a chair</b>
           </div></div>
-        <h3>Barbers and salons</h3><p>Online booking front and centre, with prices and opening hours clear to see.</p>
+        <h3>Barber</h3><p>Online booking front and centre, with prices and opening hours clear to see.</p>
       </div>
       <div class="cc">
         <div class="mini"><div class="bar"><i></i><i></i><i></i><span>kingfisherplumbing.co.uk</span></div>
           <div class="pg" style="background:#e6f0ff;color:#0d2a66">
             <svg viewBox="0 0 120 100" preserveAspectRatio="xMaxYMid meet"><circle cx="86" cy="50" r="38" fill="#2448ff"/><path d="M86 24 C 72 44, 68 54, 68 62 a18 18 0 0 0 36 0 C 104 54, 100 44, 86 24 Z" fill="#fff"/><path d="M78 62 a8 8 0 0 0 8 8" stroke="#2448ff" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
-            <strong>Kingfisher Plumbing</strong><small>Gas Safe engineers covering Oxford.</small><b style="background:#2448ff;color:#fff">Call 01865 555 012</b>
+            <strong>Kingfisher Plumbing</strong><small>Local engineers covering Oxford.</small><b style="background:#2448ff;color:#fff">Call 01865 555 012</b>
           </div></div>
-        <h3>Trades and home services</h3><p>Big call buttons, service areas and a quick quote form for jobs on the go.</p>
+        <h3>Plumber</h3><p>Big call buttons, service areas and a quick quote form for customers on the go.</p>
       </div>
       <div class="cc">
         <div class="mini"><div class="bar"><i></i><i></i><i></i><span>wildstemflowers.co.uk</span></div>
@@ -340,34 +318,19 @@ footer a:hover{text-decoration:underline}
             <svg viewBox="0 0 120 100" preserveAspectRatio="xMaxYMid meet"><path d="M86 96 L86 56" stroke="#2f8a4f" stroke-width="4"/><ellipse cx="76" cy="74" rx="10" ry="5" fill="#2f8a4f" transform="rotate(-30 76 74)"/><g fill="#e8507a"><circle cx="86" cy="34" r="13"/><circle cx="102" cy="46" r="13"/><circle cx="96" cy="64" r="13"/><circle cx="76" cy="64" r="13"/><circle cx="70" cy="46" r="13"/></g><circle cx="86" cy="50" r="10" fill="#ffd84d"/></svg>
             <strong>Wild Stem Florist</strong><small>Seasonal bouquets, same-day local delivery.</small><b style="background:#5a1530;color:#fff">Shop bouquets</b>
           </div></div>
-        <h3>Shops and makers</h3><p>Show off your products with lovely photos, and take orders or enquiries online.</p>
+        <h3>Florist</h3><p>Products shown off with lovely photos, and orders or enquiries taken online.</p>
       </div>
     </div>
-    <p class="note">These are concept designs made to show different styles. The businesses are fictional.</p>
-  </div>
-</section>
-
-<section class="band pk" id="how">
-  <div class="wrap">
-    <div class="head">
-      <h2>How it works</h2>
-      <p class="lead">You run your business. I'll handle the technical side and keep you in the loop.</p>
-    </div>
-    <div class="steps">
-      <div class="step"><h3>Free chat</h3><p>We talk about your business, your customers and what you want the website to do.</p></div>
-      <div class="step"><h3>Fixed quote</h3><p>You get a clear plan and one fixed price. No hourly billing, no hidden extras.</p></div>
-      <div class="step"><h3>Design and build</h3><p>I design your site, share a preview, and refine it with you until you love it.</p></div>
-      <div class="step"><h3>Launch and support</h3><p>Your site goes live on your own domain, and I'm here when you need changes.</p></div>
-    </div>
+    <p class="note">Concept designs. The businesses shown are fictional.</p>
   </div>
 </section>
 
 <section class="band me" id="about">
   <div class="wrap">
     <div>
-      <h2>Big-project experience, local-business care</h2>
-      <p class="lead">I'm Gaurav, an IT architect based in Oxford with over 12 years of experience building systems for banks, governments and global brands.</p>
-      <p class="lead">I bring that same care for quality, security and reliability to small businesses, explained in plain English and at a fair price.</p>
+      <h2>About me</h2>
+      <p class="lead">I'm an Information Technology Architect at AI4Process, where I lead teams designing and delivering enterprise solutions on Pega.</p>
+      <p class="lead">I started as a developer at JPMorgan Chase in Mumbai in 2013, and have since worked across India, Singapore, Saudi Arabia and the UK. Along the way I've learned that good technology is simple for the people who use it, however complex it is underneath.</p>
     </div>
     <div class="badge">
       <div class="avatar"><b>GT</b><div><strong>Gaurav Taneja</strong><span>IT Architect, Oxford, UK</span></div></div>
@@ -384,35 +347,22 @@ footer a:hover{text-decoration:underline}
   </div>
 </section>
 
-<section class="band faq" id="faq">
-  <div class="wrap">
-    <div>
-      <h2>Questions people ask</h2>
-      <p class="lead">Can't see yours? Just ask in the form below.</p>
-    </div>
-    <div id="faqs"></div>
-  </div>
-</section>
-
 <section class="band contact" id="contact">
   <div class="wrap">
     <div>
-      <h2>Let's get your business online</h2>
-      <p class="lead">Tell me a little about your business and I'll get back to you within one working day to arrange a free, no-obligation chat.</p>
-      <ul class="perks"><li>Free advice, even if you don't go ahead</li><li>A fixed price before any work starts</li><li>Friendly, local and easy to reach</li></ul>
-      <p class="direct">Prefer email? <a href="mailto:gauravrtaneja@gmail.com">gauravrtaneja@gmail.com</a></p>
+      <h2>Let's talk</h2>
+      <p class="lead">Have an idea, a project, or just a question? Send me a note and I'll get back to you.</p>
+      <p class="direct">Or email me at <a href="mailto:gauravrtaneja@gmail.com">gauravrtaneja@gmail.com</a></p>
     </div>
-    <form id="contact-form" name="website-enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-      <input type="hidden" name="form-name" value="website-enquiry">
+    <form id="contact-form" name="enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="enquiry">
       <p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
       <label for="f-name">Your name<input id="f-name" name="name" autocomplete="name" required></label>
-      <label for="f-biz">Business name<input id="f-biz" name="business" autocomplete="organization" required></label>
       <label for="f-email">Email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
-      <label for="f-phone">Phone <small>(optional)</small><input id="f-phone" name="phone" type="tel" autocomplete="tel"></label>
-      <label for="f-type">Type of business<select id="f-type" name="business_type"><option>Café or restaurant</option><option>Salon or barber</option><option>Trade or home service</option><option>Clinic or therapist</option><option>Shop or boutique</option><option>Gym or studio</option><option>Something else</option></select></label>
-      <label for="f-need">What do you need?<select id="f-need" name="package"><option>A new website</option><option>Starter</option><option>Business</option><option>Care plan</option><option>A redesign of my current site</option><option>Not sure yet</option></select></label>
-      <label class="full" for="f-msg">Anything else I should know? <small>(optional)</small><textarea id="f-msg" name="message" placeholder="For example: your current website, what's not working, or a date you'd like to launch by"></textarea></label>
-      <button class="btn go" type="submit">Request my free chat</button>
+      <label for="f-org">Business or organisation <small>(optional)</small><input id="f-org" name="organisation" autocomplete="organization"></label>
+      <label for="f-topic">What's it about?<select id="f-topic" name="topic"><option>A website or web app</option><option>Consulting or architecture</option><option>Something else</option></select></label>
+      <label class="full" for="f-msg">Message<textarea id="f-msg" name="message" required></textarea></label>
+      <button class="btn go" type="submit">Send message</button>
       <p class="status" id="status" role="status"></p>
     </form>
   </div>
@@ -422,7 +372,7 @@ footer a:hover{text-decoration:underline}
 <footer>
   <div class="wrap">
     <a class="logo" href="#top"><b>GT</b>Gaurav Taneja</a>
-    <span>Websites for local businesses · Oxford, UK · © <span id="yr">2026</span></span>
+    <span>Oxford, UK · © <span id="yr">2026</span></span>
     <ul>
       <li><a href="https://www.linkedin.com/in/gaurav-taneja-37713aa0/">LinkedIn</a></li>
       <li><a href="https://topmate.io/gaurav_taneja">Topmate</a></li>
@@ -434,42 +384,30 @@ footer a:hover{text-decoration:underline}
 <script>
 {
   const ink = "#14172b";
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const ic = {
-    phone:`<rect x="15" y="8" width="22" height="36" rx="4" fill="none" stroke="${ink}" stroke-width="2.5"/><circle cx="26" cy="38" r="2" fill="${ink}"/>`,
-    search:`<circle cx="23" cy="23" r="10" fill="none" stroke="${ink}" stroke-width="2.5"/><path d="M31 31l8 8" stroke="${ink}" stroke-width="3" stroke-linecap="round"/>`,
-    pin:`<path d="M26 44s-12-12-12-21a12 12 0 0 1 24 0c0 9-12 21-12 21z" fill="none" stroke="${ink}" stroke-width="2.5"/><circle cx="26" cy="23" r="4" fill="#2448ff"/>`,
-    cal:`<rect x="10" y="13" width="32" height="28" rx="5" fill="none" stroke="${ink}" stroke-width="2.5"/><path d="M10 21h32M18 9v8M34 9v8" stroke="${ink}" stroke-width="2.5" stroke-linecap="round"/><rect x="17" y="27" width="7" height="7" rx="2" fill="#2448ff"/>`,
-    bolt:`<path d="M29 8L14 29h11l-3 15 16-22H27z" fill="none" stroke="${ink}" stroke-width="2.5" stroke-linejoin="round"/>`,
-    key:`<circle cx="18" cy="26" r="8" fill="none" stroke="${ink}" stroke-width="2.5"/><path d="M26 26h16M36 26v6M41 26v4" stroke="${ink}" stroke-width="2.5" stroke-linecap="round"/>`
+    web:`<rect x="8" y="11" width="36" height="30" rx="5" fill="none" stroke="${ink}" stroke-width="2.5"/><path d="M8 19h36" stroke="${ink}" stroke-width="2.5"/><circle cx="13" cy="15" r="1.6" fill="${ink}"/><circle cx="18" cy="15" r="1.6" fill="${ink}"/><rect x="14" y="25" width="14" height="9" rx="2" fill="#2448ff"/>`,
+    flow:`<rect x="7" y="20" width="10" height="12" rx="3" fill="none" stroke="${ink}" stroke-width="2.5"/><rect x="21" y="20" width="10" height="12" rx="3" fill="none" stroke="${ink}" stroke-width="2.5"/><rect x="35" y="20" width="10" height="12" rx="3" fill="#2448ff"/><path d="M17 26h4M31 26h4" stroke="${ink}" stroke-width="2.5"/>`,
+    arch:`<path d="M26 8l17 9-17 9-17-9z" fill="none" stroke="${ink}" stroke-width="2.5" stroke-linejoin="round"/><path d="M9 26l17 9 17-9M9 35l17 9 17-9" fill="none" stroke="${ink}" stroke-width="2.5" stroke-linejoin="round"/><circle cx="26" cy="17" r="3" fill="#2448ff"/>`
   };
   const features = [
-    ["phone","Looks great on phones","Most local searches happen on a phone, so your site is designed for small screens first."],
-    ["search","Found on Google","Set up so people searching for what you do near Oxford can find you."],
-    ["pin","Maps, hours and directions","Make it easy to visit you, with your opening hours and location always up to date."],
-    ["cal","Bookings and enquiries","Booking, quote and contact forms that send new customers straight to your inbox."],
-    ["bolt","Fast and secure","Quick to load, with HTTPS and reliable hosting, so visitors don't give up and leave."],
-    ["key","Yours to keep","Your domain, your content, your site. No lock-in contracts."]
+    ["web","Websites and web apps","Modern, fast websites that look great on phones, are easy to find on Google, and make it simple for people to get in touch."],
+    ["flow","Process automation","Turning paper forms, spreadsheets and email chains into clear digital workflows, from small tools to Pega platforms."],
+    ["arch","Architecture and consulting","Independent technical advice: choosing the right approach, planning the build, and leading teams to deliver it."]
   ];
   document.getElementById("features").innerHTML = features.map(([k,t,d]) =>
     `<article class="feat"><span class="ic"><svg width="52" height="52" viewBox="0 0 52 52">${ic[k]}</svg></span><h3>${t}</h3><p>${d}</p></article>`).join("");
 
-  const faqs = [
-    ["How much does a website cost?","It depends on what you need. After a free chat I'll give you one fixed price for the whole job, so you know the cost before any work starts."],
-    ["How long does it take?","It depends on the size of the site and how quickly we can gather your words and photos. I'll give you a timeline with your quote."],
-    ["I'm not technical. Is that a problem?","Not at all. I'll explain everything in plain English and handle the technical work, including your domain, hosting and Google set-up."],
-    ["I already have a website. Can you help?","Yes. I can redesign it, speed it up, or simply look after it with a care plan."],
-    ["Will I own my website?","Yes. Your domain and your content are yours, and you're never locked into a contract."]
+  const projects = [
+    ["Ministry of Justice, Saudi Arabia","Lead System Architect","Led the Taradhi mediation and reconciliation app from day one. Live within 7 months and widely used by residents across Saudi Arabia."],
+    ["Saudi Customs","Data migration","Moved about 200,000 cases from a legacy system in 3 hours on go-live day, with a solution reused at ports across the country."],
+    ["NCS Group, Singapore","Tech Lead","Led a team of 8 through design, performance tuning, code review and delivery of an aviation operations system."]
   ];
-  document.getElementById("faqs").innerHTML = faqs.map(([q,a],i) =>
-    `<details${i===0?" open":""}><summary>${q}</summary><p>${a}</p></details>`).join("");
+  document.getElementById("projects").innerHTML = projects.map(([t,r,d]) =>
+    `<article class="feat proj"><span class="role">${esc(r)}</span><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join("");
 
   document.getElementById("yr").textContent = new Date().getFullYear();
 
-  /* package buttons pre-select the package in the form */
-  const need = document.getElementById("f-need");
-  document.querySelectorAll("[data-pkg]").forEach(b => b.addEventListener("click", () => { need.value = b.dataset.pkg; }));
-
-  /* enquiry form: posts to Netlify Forms when live */
   const form = document.getElementById("contact-form"), status = document.getElementById("status");
   form.addEventListener("submit", async e => {
     e.preventDefault();
@@ -478,7 +416,7 @@ footer a:hover{text-decoration:underline}
       const res = await fetch("/", {method:"POST", headers:{"Content-Type":"application/x-www-form-urlencoded"}, body:new URLSearchParams(new FormData(form)).toString()});
       if (!res.ok) throw new Error(res.status);
       form.reset();
-      status.className = "status ok"; status.textContent = "Thank you! I'll be in touch within one working day.";
+      status.className = "status ok"; status.textContent = "Thank you! Your message has been sent. I'll be in touch soon.";
     } catch (err) {
       status.className = "status err"; status.textContent = "Sorry, that didn't send. Please email gauravrtaneja@gmail.com instead.";
     }
