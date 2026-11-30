@@ -129,6 +129,16 @@ input,select,textarea{font:16px Figtree,sans-serif;padding:14px 16px;border-radi
 input:focus,select:focus,textarea:focus{border-color:var(--terra)}
 textarea{min-height:130px;resize:vertical}
 form .btn{grid-column:1/-1}
+.picks{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.picks legend{font-size:15px;font-weight:600;margin-bottom:8px;padding:0}
+.picks legend small{font-weight:500;color:var(--soft)}
+.pick{display:block;cursor:pointer}
+.pick input{position:absolute;opacity:0;width:1px;height:1px}
+.pick span{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid #ead9c4;background:#fff;font-size:15px;font-weight:600;transition:background .15s,border-color .15s}
+.pick span::before{content:"";width:16px;height:16px;border-radius:5px;border:2px solid #cdb7a3;flex:none}
+.pick input:checked+span{background:#fde2c4;border-color:var(--terra)}
+.pick input:checked+span::before{background:var(--terra) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-6.5' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat;border-color:var(--terra)}
+.pick input:focus-visible+span{outline:3px solid var(--terra);outline-offset:2px}
 .status{grid-column:1/-1;font-size:15px;font-weight:600;min-height:1.4em}
 .status.ok{color:#2b7a4b}
 .status.err{color:#b23a1a}
@@ -293,12 +303,24 @@ footer a:hover{text-decoration:underline}
     </div>
     <form id="contact-form" name="enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field">
       <input type="hidden" name="form-name" value="enquiry">
+      <input type="hidden" name="looking_for" id="f-looking" value="">
       <p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
       <label for="f-name">Your name<input id="f-name" name="name" autocomplete="name" required></label>
-      <label for="f-email">Email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
       <label for="f-org">Business name<input id="f-org" name="organisation" autocomplete="organization" required></label>
-      <label for="f-topic">What's it about?<select id="f-topic" name="topic"><option>A website</option><option>A digital tool or process</option><option>Advice</option><option>Something else</option></select></label>
-      <label class="full" for="f-msg">Message<textarea id="f-msg" name="message" required placeholder="Tell me a little about what you have in mind"></textarea></label>
+      <label for="f-email">Email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+      <label for="f-phone">Contact number<input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="e.g. 07700 900123" required></label>
+      <label for="f-time">Best time to call<select id="f-time" name="preferred_time"><option>Any time</option><option>Morning (9am to 12pm)</option><option>Afternoon (12pm to 5pm)</option><option>Evening (5pm to 8pm)</option><option>Please email me instead</option></select></label>
+      <label for="f-site">Current website, if any<input id="f-site" name="current_website" type="text" inputmode="url" placeholder="e.g. mybakery.co.uk"></label>
+      <fieldset class="full picks" id="f-picks">
+        <legend>What are you looking for? <small>(tick all that apply)</small></legend>
+        <label class="pick"><input type="checkbox" value="A new website"><span>A new website</span></label>
+        <label class="pick"><input type="checkbox" value="Refresh my current website"><span>Refresh my current website</span></label>
+        <label class="pick"><input type="checkbox" value="Online bookings or orders"><span>Online bookings or orders</span></label>
+        <label class="pick"><input type="checkbox" value="Being found on Google"><span>Being found on Google</span></label>
+        <label class="pick"><input type="checkbox" value="A digital tool or process"><span>A digital tool or process</span></label>
+        <label class="pick"><input type="checkbox" value="Just some advice"><span>Just some advice</span></label>
+      </fieldset>
+      <label class="full" for="f-msg">Tell me a bit more<textarea id="f-msg" name="message" required placeholder="What does your business do, and what would you like your website to help with?"></textarea></label>
       <button class="btn go" type="submit">Send message</button>
       <p class="status" id="status" role="status"></p>
     </form>
@@ -392,8 +414,12 @@ footer a:hover{text-decoration:underline}
   document.getElementById("yr").textContent = new Date().getFullYear();
 
   const form = document.getElementById("contact-form"), status = document.getElementById("status");
+  const picks = [...document.querySelectorAll("#f-picks input")], looking = document.getElementById("f-looking");
   form.addEventListener("submit", async e => {
     e.preventDefault();
+    const chosen = picks.filter(c => c.checked).map(c => c.value);
+    if (!chosen.length) { status.className = "status err"; status.textContent = "Please tick at least one thing you're looking for."; picks[0].focus(); return; }
+    looking.value = chosen.join(", ");
     status.className = "status"; status.textContent = "Sending…";
     try {
       const res = await fetch("/", {method:"POST", headers:{"Content-Type":"application/x-www-form-urlencoded"}, body:new URLSearchParams(new FormData(form)).toString()});
