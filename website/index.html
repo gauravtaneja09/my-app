@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alex Morgan</title>
+<meta name="description" content="Alex Morgan, product strategist. Helping early-stage teams turn rough ideas into products people use.">
+<meta property="og:title" content="Alex Morgan, product strategist">
+<meta property="og:description" content="Helping early-stage teams turn rough ideas into products people use.">
+<meta property="og:type" content="website">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b8f5d0'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='28' text-anchor='middle' fill='%23000'%3EAM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a personal brand site, confident and calm
+   IDEA a printed studio monograph: black and white pages with one mint field
+   PICTURE a large generative mark built from the initials' grid, then one artwork per project
+   COLOUR white ground, black ink, mint #b8f5d0 field; night: black ground, mint as ink
+   TYPE Space Grotesk 700 display + Inter text
+   LAYOUT laptop: mint field left with name and pitch, artwork right, full height; phone: name, art, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0b0b);--ink:light-dark(#0a0a0a,#f2f2f2);--soft:light-dark(#4a4a4a,#b4b4b4);--line:light-dark(#e4e4e4,#262626);--mint:#b8f5d0;--mintInk:#0a0a0a;--field:light-dark(#b8f5d0,#b8f5d0);--card:light-dark(#f5f5f5,#151515)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:21px;line-height:1.2}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin-inline:auto}
+.band{padding-block:clamp(48px,7vw,104px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid currentColor;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn.solid{background:#0a0a0a;color:#fff;border-color:#0a0a0a}
+/* nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--field);color:var(--mintInk);padding-block:14px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--field);z-index:11}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.logo{font:700 20px "Space Grotesk",sans-serif;text-decoration:none;letter-spacing:-.02em}
+.nav ul{display:flex;gap:clamp(12px,2.4vw,28px);list-style:none;margin:0;padding:0;font-weight:500;font-size:15px}
+.nav ul a{text-decoration:none}
+.nav ul a:hover{text-decoration:underline;text-underline-offset:4px}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr)}
+.hero .pitch{background:var(--field);color:var(--mintInk);display:flex;flex-direction:column;justify-content:flex-end;gap:24px}
+.hero h1{font-size:clamp(48px,7.4vw,96px)}
+.hero .lede{font-size:clamp(18px,1.6vw,21px);max-width:30em;line-height:1.5}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero .ctas .btn:not(.solid){color:var(--mintInk)}
+.avail{display:inline-flex;align-items:center;gap:10px;font-weight:500;font-size:15px}
+.avail i{width:10px;height:10px;border-radius:50%;background:#0a0a0a;box-shadow:0 0 0 4px rgba(0,0,0,.12)}
+.art{position:relative;min-height:360px;background:var(--bg)}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(0,0,0,.2);padding-top:20px;gap:16px}
+.facts b{display:block;font:700 clamp(26px,3vw,36px)/1 "Space Grotesk",sans-serif;letter-spacing:-.02em}
+.facts span{font-size:14px}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);min-height:min(calc(100svh - 64px),860px)}.art{min-height:0}}
+/* about */
+.about .wrap{display:grid;gap:clamp(32px,5vw,72px)}
+@media(min-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}}
+.about .body p+p{margin-top:16px}
+.about .body{font-size:18px;color:var(--soft);max-width:38em}
+.about .body strong{color:var(--ink);font-weight:600}
+/* services */
+.svc{border-top:1px solid var(--line)}
+.svc .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:2px;margin-top:40px;background:var(--line);border:2px solid var(--line)}
+.svc article{background:var(--bg);padding:28px;display:flex;flex-direction:column;gap:12px}
+.svc .ico{width:56px;height:56px}
+.svc p{color:var(--soft)}
+/* work */
+.work{background:var(--card)}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.head p{color:var(--soft);max-width:28em}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin-top:40px}
+.proj{display:flex;flex-direction:column;gap:14px}
+.cover{position:relative;aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:#0a0a0a}
+.cover svg{position:absolute;inset:0;width:100%;height:100%}
+.tag{font-size:14px;color:var(--soft)}
+.proj p{color:var(--soft)}
+/* writing */
+.posts{margin-top:32px;border-top:2px solid var(--ink)}
+.post{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 24px;padding-block:22px;border-bottom:1px solid var(--line);text-decoration:none}
+.post:hover h3{text-decoration:underline;text-underline-offset:5px}
+.post time{color:var(--soft);font-size:14px;white-space:nowrap;align-self:center}
+.post p{grid-column:1/-1;color:var(--soft);max-width:44em}
+/* contact */
+.contact{background:#0a0a0a;color:#f2f2f2}
+.contact .wrap{display:grid;gap:clamp(32px,5vw,72px)}
+@media(min-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.contact h2{font-size:clamp(40px,6vw,72px);color:var(--mint)}
+.contact .alt{margin-top:24px;color:#b4b4b4}
+.contact .alt a{color:#fff}
+form{display:grid;gap:16px}
+label{display:grid;gap:6px;font-size:15px;font-weight:500}
+input,textarea{font:16px Inter,sans-serif;padding:14px;border-radius:8px;border:1px solid #444;background:#151515;color:#f2f2f2;width:100%}
+textarea{min-height:140px;resize:vertical}
+form .btn{justify-self:start;background:var(--mint);color:#0a0a0a;border-color:var(--mint);cursor:pointer;font-size:16px}
+.status{font-size:15px;min-height:1.5em}
+.hp{position:absolute;left:-9999px}
+footer{background:#0a0a0a;color:#9a9a9a;font-size:14px;border-top:1px solid #262626;padding-block:28px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
+footer a{color:#f2f2f2;text-decoration:none}
+footer a:hover{text-decoration:underline}
+.note{font-size:13px}
+@media(max-width:600px){.nav ul{gap:14px;font-size:14px}.nav ul li.hide{display:none}.facts{gap:10px}.post{grid-template-columns:minmax(0,1fr)}.post time{order:-1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top">Alex Morgan</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li class="hide"><a href="#services">Services</a></li>
+      <li><a href="#work">Work</a></li>
+      <li class="hide"><a href="#writing">Writing</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="pitch band">
+    <span class="avail"><i></i>Taking on new projects for early 2027</span>
+    <h1>Alex Morgan</h1>
+    <p class="lede">Product strategist. I help early-stage teams turn rough ideas into products people actually use, and the plan to get there.</p>
+    <div class="ctas">
+      <a class="btn solid" href="#contact">Work with me</a>
+      <a class="btn" href="#work">See my work</a>
+    </div>
+    <div class="facts">
+      <div><b>10+</b><span>years in product</span></div>
+      <div><b>40</b><span>launches shipped</span></div>
+      <div><b>3</b><span>continents worked on</span></div>
+    </div>
+  </div>
+  <div class="art" aria-hidden="true"><svg id="mark"></svg></div>
+</header>
+
+<main>
+<section class="band about" id="about">
+  <div class="wrap">
+    <h2>A short story about how I work</h2>
+    <div class="body">
+      <p><strong>I started as an engineer and moved into product</strong> because I kept asking why we were building things before asking how. That habit stuck.</p>
+      <p>Today I work with founders and small teams at the messy beginning: deciding what to build first, testing it with real people, and writing a roadmap the whole team believes in.</p>
+      <p>Outside work I write about product thinking, mentor first-time founders, and spend too many weekends on long walks with a camera.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band svc" id="services">
+  <div class="wrap">
+    <div class="head">
+      <h2>What I can help with</h2>
+      <p>Three ways to work together, from a single workshop to a few months alongside your team.</p>
+    </div>
+    <div class="grid">
+      <article>
+        <svg class="ico" viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="var(--mint)"/><circle cx="28" cy="28" r="12" fill="none" stroke="#0a0a0a" stroke-width="3"/><circle cx="28" cy="28" r="4" fill="#0a0a0a"/></svg>
+        <h3>Product strategy</h3>
+        <p>Find the problem worth solving, pick the first version to build, and set goals you can measure.</p>
+      </article>
+      <article>
+        <svg class="ico" viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="var(--mint)"/><path d="M14 38 L24 26 L32 32 L42 18" fill="none" stroke="#0a0a0a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Discovery and testing</h3>
+        <p>Interviews, prototypes and quick experiments that tell you what to keep and what to cut.</p>
+      </article>
+      <article>
+        <svg class="ico" viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="var(--mint)"/><rect x="14" y="16" width="28" height="5" rx="2" fill="#0a0a0a"/><rect x="14" y="26" width="20" height="5" rx="2" fill="#0a0a0a"/><rect x="14" y="36" width="24" height="5" rx="2" fill="#0a0a0a"/></svg>
+        <h3>Roadmaps and coaching</h3>
+        <p>A clear plan for the next two quarters, and coaching for the people who will run it.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band work" id="work">
+  <div class="wrap">
+    <div class="head">
+      <h2>Selected work</h2>
+      <p>A few recent projects. Ask me about the rest.</p>
+    </div>
+    <div class="projects" id="projects"></div>
+  </div>
+</section>
+
+<section class="band" id="writing">
+  <div class="wrap">
+    <div class="head">
+      <h2>Writing</h2>
+      <p>Notes on building products, published every few weeks.</p>
+    </div>
+    <div class="posts" id="posts"></div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's build something good.</h2>
+      <p class="alt">Tell me a little about your project and I'll reply within two working days. Prefer email? Write to <a href="mailto:hello@example.com">hello@example.com</a>.</p>
+    </div>
+    <form id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="contact">
+      <p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
+      <label for="f-name">Your name<input id="f-name" name="name" autocomplete="name" required></label>
+      <label for="f-email">Email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+      <label for="f-msg">What are you working on?<textarea id="f-msg" name="message" required></textarea></label>
+      <button class="btn" type="submit">Send message</button>
+      <p class="status" id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Alex Morgan <span class="note">· Sample content, to be replaced with yours</span></span>
+    <ul>
+      <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+      <li><a href="https://github.com/">GitHub</a></li>
+      <li><a href="https://x.com/">X</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+{
+  const projects = [
+    {t:"Rebuilding onboarding for a fintech app", tag:"Strategy · Discovery", d:"Cut sign-up from nine steps to four and lifted completion by a third in six weeks.", k:0},
+    {t:"Launching a marketplace in a new city", tag:"Go-to-market", d:"Planned and ran the pilot that proved demand before the team raised its next round.", k:1},
+    {t:"A roadmap for a 12-person health startup", tag:"Roadmap · Coaching", d:"Turned forty feature requests into a two-quarter plan, and coached the first PM hire.", k:2}
+  ];
+  const posts = [
+    {t:"Your first version should embarrass you a little", d:"Why the smallest useful product beats the most impressive one.", date:"Nov 2026"},
+    {t:"Five interview questions that actually tell you something", d:"Skip the hypotheticals and ask about the last time it happened.", date:"Oct 2026"},
+    {t:"Roadmaps are promises about problems, not features", d:"How to write a plan that survives contact with reality.", date:"Sep 2026"}
+  ];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+  const rnd = seed => { let s = seed; return () => (s = s * 16807 % 2147483647) / 2147483647; };
+
+  const cover = (k, W, H) => {
+    const r = rnd(k * 97 + 13); let g = "";
+    if (k === 0) { for (let i = 0; i < 14; i++) { const y = H * (i + 1) / 15; g += `<path d="M0 ${y} C ${W*.3} ${y - 40*r()}, ${W*.6} ${y + 40*r()}, ${W} ${y - 20}" stroke="#b8f5d0" stroke-width="${1 + i*.35}" fill="none" opacity="${.35 + i/22}"/>`; } }
+    else if (k === 1) { const n = 9; for (let x = 0; x < n; x++) for (let y = 0; y < 7; y++) { const rr = 4 + 14 * r(); g += `<circle cx="${(x+.5)*W/n}" cy="${(y+.5)*H/7}" r="${rr}" fill="${r() > .78 ? '#b8f5d0' : 'none'}" stroke="#b8f5d0" stroke-width="1.5"/>`; } }
+    else { for (let i = 0; i < 8; i++) { const w = W * (.25 + .7 * r()); g += `<rect x="${W*.08}" y="${H*(.1 + i*.105)}" width="${w}" height="${H*.06}" rx="4" fill="#b8f5d0" opacity="${i === 3 ? 1 : .28}"/>`; } }
+    return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice">${g}</svg>`;
+  };
+
+  document.getElementById("projects").innerHTML = projects.map(p => `
+    <article class="proj"><div class="cover">${cover(p.k, 400, 300)}</div>
+    <span class="tag">${esc(p.tag)}</span><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p></article>`).join("");
+
+  document.getElementById("posts").innerHTML = posts.map(p => `
+    <a class="post" href="#writing"><h3>${esc(p.t)}</h3><time>${esc(p.date)}</time><p>${esc(p.d)}</p></a>`).join("");
+
+  /* hero mark: a grid of tiles; the cells that spell the initials are filled */
+  const A = ["01110","10001","10001","11111","10001","10001","10001"];
+  const M = ["10001","11011","10101","10101","10001","10001","10001"];
+  const mark = document.getElementById("mark");
+  const drawMark = () => {
+    const W = mark.clientWidth, H = mark.clientHeight; if (!W || !H) return;
+    const cols = 13, rows = 9, cell = Math.min(W / (cols + 1), H / (rows + 1));
+    const ox = (W - cols * cell) / 2, oy = (H - rows * cell) / 2, r = rnd(7);
+    const dark = getComputedStyle(document.body).backgroundColor !== "rgb(255, 255, 255)";
+    const ink = dark ? "#f2f2f2" : "#0a0a0a";
+    let g = "";
+    for (let y = 0; y < rows; y++) for (let x = 0; x < cols; x++) {
+      const ly = y - 1, on = ly >= 0 && ly < 7 && ((x >= 1 && x < 6 && A[ly][x-1] === "1") || (x >= 7 && x < 12 && M[ly][x-7] === "1"));
+      const cx = ox + (x + .5) * cell, cy = oy + (y + .5) * cell, s = cell * .42;
+      if (on) g += `<rect x="${cx-s}" y="${cy-s}" width="${2*s}" height="${2*s}" rx="${s*.35}" fill="#b8f5d0" stroke="${ink}" stroke-width="2"/>`;
+      else g += `<circle cx="${cx}" cy="${cy}" r="${cell * (.06 + .1 * r())}" fill="${ink}" opacity=".5"/>`;
+    }
+    mark.innerHTML = g;
+  };
+  const markRO = new ResizeObserver(drawMark); markRO.observe(mark);
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", drawMark);
+
+  document.getElementById("yr").textContent = new Date().getFullYear();
+
+  /* contact form: posts to Netlify Forms when live */
+  const form = document.getElementById("contact-form"), status = document.getElementById("status");
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    status.textContent = "Sending…";
+    try {
+      const res = await fetch("/", {method:"POST", headers:{"Content-Type":"application/x-www-form-urlencoded"}, body:new URLSearchParams(new FormData(form)).toString()});
+      if (!res.ok) throw new Error(res.status);
+      form.reset();
+      status.textContent = "Thanks, your message is on its way. I'll reply soon.";
+    } catch (err) {
+      status.textContent = "That didn't go through. Please email hello@example.com instead.";
+    }
+  });
+}
+</script>
+</body>
+</html>

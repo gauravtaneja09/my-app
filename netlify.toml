@@ -1,0 +1,5 @@
+# Netlify deploy settings for the personal website.
+# The site is plain HTML/CSS/JS, so there is no build step.
+[build]
+  publish = "website"
+  command = ""
