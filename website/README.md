@@ -23,3 +23,8 @@ kept up to date with your own details.
 
 The form uses Netlify Forms, so it works automatically once deployed on Netlify.
 Submissions appear in the Netlify dashboard under **Forms**.
+
+## Deploying
+
+Netlify deploys automatically on every push to the site's branch. After enabling
+form detection in Netlify, a fresh deploy is needed for the `enquiry` form to be detected.
