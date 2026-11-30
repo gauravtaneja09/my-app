@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Alex Morgan</title>
-<meta name="description" content="Alex Morgan, product strategist. Helping early-stage teams turn rough ideas into products people use.">
-<meta property="og:title" content="Alex Morgan, product strategist">
-<meta property="og:description" content="Helping early-stage teams turn rough ideas into products people use.">
+<title>Gaurav Taneja</title>
+<meta name="description" content="Gaurav Taneja, Pega Lead System Architect based in Oxford, UK. 12+ years designing and delivering enterprise solutions.">
+<meta property="og:title" content="Gaurav Taneja, Pega Lead System Architect">
+<meta property="og:description" content="12+ years designing and delivering enterprise Pega solutions for banks, governments and global brands.">
 <meta property="og:type" content="website">
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b8f5d0'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='28' text-anchor='middle' fill='%23000'%3EAM%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b8f5d0'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='28' text-anchor='middle' fill='%23000'%3EGT%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE occasion: a personal brand site, confident and calm
    IDEA a printed studio monograph: black and white pages with one mint field
-   PICTURE a large generative mark built from the initials' grid, then one artwork per project
+   PICTURE a large mark built from the initials GT on a grid, then one artwork per project
    COLOUR white ground, black ink, mint #b8f5d0 field; night: black ground, mint as ink
    TYPE Space Grotesk 700 display + Inter text
    LAYOUT laptop: mint field left with name and pitch, artwork right, full height; phone: name, art, buttons */
@@ -88,6 +88,13 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
 .post:hover h3{text-decoration:underline;text-underline-offset:5px}
 .post time{color:var(--soft);font-size:14px;white-space:nowrap;align-self:center}
 .post p{grid-column:1/-1;color:var(--soft);max-width:44em}
+.post time{white-space:nowrap}
+.creds{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:32px;margin-top:56px}
+.creds h3{margin-bottom:12px}
+.creds ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.creds li{padding-left:18px;position:relative}
+.creds li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;border-radius:2px;background:var(--mint);outline:1.5px solid var(--ink)}
+.creds span{color:var(--soft);font-size:15px}
 /* contact */
 .contact{background:#0a0a0a;color:#f2f2f2}
 .contact .wrap{display:grid;gap:clamp(32px,5vw,72px)}
@@ -116,12 +123,11 @@ footer a:hover{text-decoration:underline}
 
 <nav class="nav" aria-label="Main">
   <div class="wrap">
-    <a class="logo" href="#top">Alex Morgan</a>
+    <a class="logo" href="#top">Gaurav Taneja</a>
     <ul>
       <li><a href="#about">About</a></li>
-      <li class="hide"><a href="#services">Services</a></li>
       <li><a href="#work">Work</a></li>
-      <li class="hide"><a href="#writing">Writing</a></li>
+      <li class="hide"><a href="#experience">Experience</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -129,17 +135,17 @@ footer a:hover{text-decoration:underline}
 
 <header class="hero" id="top">
   <div class="pitch band">
-    <span class="avail"><i></i>Taking on new projects for early 2027</span>
-    <h1>Alex Morgan</h1>
-    <p class="lede">Product strategist. I help early-stage teams turn rough ideas into products people actually use, and the plan to get there.</p>
+    <span class="avail"><i></i>Based in Oxford, UK</span>
+    <h1>Gaurav Taneja</h1>
+    <p class="lede">Pega Lead System Architect. For over 12 years I've designed and delivered enterprise solutions for banks, governments and global brands, and led the teams that build them.</p>
     <div class="ctas">
-      <a class="btn solid" href="#contact">Work with me</a>
-      <a class="btn" href="#work">See my work</a>
+      <a class="btn solid" href="#contact">Get in touch</a>
+      <a class="btn" href="https://topmate.io/gaurav_taneja">Book a session</a>
     </div>
     <div class="facts">
-      <div><b>10+</b><span>years in product</span></div>
-      <div><b>40</b><span>launches shipped</span></div>
-      <div><b>3</b><span>continents worked on</span></div>
+      <div><b>12+</b><span>years with Pega</span></div>
+      <div><b>5</b><span>certifications</span></div>
+      <div><b>4</b><span>countries worked in</span></div>
     </div>
   </div>
   <div class="art" aria-hidden="true"><svg id="mark"></svg></div>
@@ -148,37 +154,11 @@ footer a:hover{text-decoration:underline}
 <main>
 <section class="band about" id="about">
   <div class="wrap">
-    <h2>A short story about how I work</h2>
+    <h2>About me</h2>
     <div class="body">
-      <p><strong>I started as an engineer and moved into product</strong> because I kept asking why we were building things before asking how. That habit stuck.</p>
-      <p>Today I work with founders and small teams at the messy beginning: deciding what to build first, testing it with real people, and writing a roadmap the whole team believes in.</p>
-      <p>Outside work I write about product thinking, mentor first-time founders, and spend too many weekends on long walks with a camera.</p>
-    </div>
-  </div>
-</section>
-
-<section class="band svc" id="services">
-  <div class="wrap">
-    <div class="head">
-      <h2>What I can help with</h2>
-      <p>Three ways to work together, from a single workshop to a few months alongside your team.</p>
-    </div>
-    <div class="grid">
-      <article>
-        <svg class="ico" viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="var(--mint)"/><circle cx="28" cy="28" r="12" fill="none" stroke="#0a0a0a" stroke-width="3"/><circle cx="28" cy="28" r="4" fill="#0a0a0a"/></svg>
-        <h3>Product strategy</h3>
-        <p>Find the problem worth solving, pick the first version to build, and set goals you can measure.</p>
-      </article>
-      <article>
-        <svg class="ico" viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="var(--mint)"/><path d="M14 38 L24 26 L32 32 L42 18" fill="none" stroke="#0a0a0a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <h3>Discovery and testing</h3>
-        <p>Interviews, prototypes and quick experiments that tell you what to keep and what to cut.</p>
-      </article>
-      <article>
-        <svg class="ico" viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="var(--mint)"/><rect x="14" y="16" width="28" height="5" rx="2" fill="#0a0a0a"/><rect x="14" y="26" width="20" height="5" rx="2" fill="#0a0a0a"/><rect x="14" y="36" width="24" height="5" rx="2" fill="#0a0a0a"/></svg>
-        <h3>Roadmaps and coaching</h3>
-        <p>A clear plan for the next two quarters, and coaching for the people who will run it.</p>
-      </article>
+      <p><strong>I'm an Information Technology Architect at AI4Process</strong>, where I lead consulting teams through the design, development and rollout of client solutions on Pega.</p>
+      <p>I started as a Pega developer at JPMorgan Chase in Mumbai in 2013. Since then I've worked across India, Singapore, Saudi Arabia and the UK, for clients including Mercedes-Benz, NCS Group, Saudi Customs and the Saudi Ministry of Justice.</p>
+      <p>What I enjoy most is getting a complex system live and then helping the people who use it get the most out of it.</p>
     </div>
   </div>
 </section>
@@ -187,34 +167,59 @@ footer a:hover{text-decoration:underline}
   <div class="wrap">
     <div class="head">
       <h2>Selected work</h2>
-      <p>A few recent projects. Ask me about the rest.</p>
+      <p>A few projects I've led.</p>
     </div>
     <div class="projects" id="projects"></div>
   </div>
 </section>
 
-<section class="band" id="writing">
+<section class="band" id="experience">
   <div class="wrap">
     <div class="head">
-      <h2>Writing</h2>
-      <p>Notes on building products, published every few weeks.</p>
+      <h2>Experience</h2>
+      <p>Pega architecture and consulting since 2013.</p>
     </div>
     <div class="posts" id="posts"></div>
+    <div class="creds">
+      <div>
+        <h3>Certifications</h3>
+        <ul>
+          <li>Certified Lead System Architect (CLSA)</li>
+          <li>Certified Senior System Architect (CSSA)</li>
+          <li>Certified System Architect (CSA)</li>
+          <li>Certified Pega Decisioning Consultant</li>
+          <li>Certified Blockchain Expert</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Education</h3>
+        <ul>
+          <li>Bachelor's degree, Computer Science<br><span>Vivekanand Education Society's Institute of Technology, 2009 to 2013</span></li>
+          <li>Data structures, algorithms and system design<br><span>Scaler Academy, 2021</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Publication</h3>
+        <ul>
+          <li>Relaxed Context-Aware Machine Learning Middleware (RCAMM) for Android: A Step towards Sustainability</li>
+        </ul>
+      </div>
+    </div>
   </div>
 </section>
 
 <section class="band contact" id="contact">
   <div class="wrap">
     <div>
-      <h2>Let's build something good.</h2>
-      <p class="alt">Tell me a little about your project and I'll reply within two working days. Prefer email? Write to <a href="mailto:hello@example.com">hello@example.com</a>.</p>
+      <h2>Let's talk.</h2>
+      <p class="alt">Working on a Pega project or need an architect's view? Send me a message, email <a href="mailto:gauravrtaneja@gmail.com">gauravrtaneja@gmail.com</a>, or <a href="https://topmate.io/gaurav_taneja">book a session on Topmate</a>.</p>
     </div>
     <form id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
       <input type="hidden" name="form-name" value="contact">
       <p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
       <label for="f-name">Your name<input id="f-name" name="name" autocomplete="name" required></label>
       <label for="f-email">Email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
-      <label for="f-msg">What are you working on?<textarea id="f-msg" name="message" required></textarea></label>
+      <label for="f-msg">How can I help?<textarea id="f-msg" name="message" required></textarea></label>
       <button class="btn" type="submit">Send message</button>
       <p class="status" id="status" role="status"></p>
     </form>
@@ -224,11 +229,10 @@ footer a:hover{text-decoration:underline}
 
 <footer>
   <div class="wrap">
-    <span>© <span id="yr">2026</span> Alex Morgan <span class="note">· Sample content, to be replaced with yours</span></span>
+    <span>© <span id="yr">2026</span> Gaurav Taneja</span>
     <ul>
-      <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
-      <li><a href="https://github.com/">GitHub</a></li>
-      <li><a href="https://x.com/">X</a></li>
+      <li><a href="https://www.linkedin.com/in/gaurav-taneja-37713aa0/">LinkedIn</a></li>
+      <li><a href="https://topmate.io/gaurav_taneja">Topmate</a></li>
     </ul>
   </div>
 </footer>
@@ -236,14 +240,15 @@ footer a:hover{text-decoration:underline}
 <script>
 {
   const projects = [
-    {t:"Rebuilding onboarding for a fintech app", tag:"Strategy · Discovery", d:"Cut sign-up from nine steps to four and lifted completion by a third in six weeks.", k:0},
-    {t:"Launching a marketplace in a new city", tag:"Go-to-market", d:"Planned and ran the pilot that proved demand before the team raised its next round.", k:1},
-    {t:"A roadmap for a 12-person health startup", tag:"Roadmap · Coaching", d:"Turned forty feature requests into a two-quarter plan, and coached the first PM hire.", k:2}
+    {t:"Taradhi, Ministry of Justice, Saudi Arabia", tag:"Lead System Architect · 2019 to 2021", d:"Led the mediation and reconciliation app from day one. Live within 7 months, with Pega Web Mashup, OpenID Connect and fingerprint verification. Widely used by residents across Saudi Arabia.", k:0},
+    {t:"Legacy data migration, Saudi Customs", tag:"Data Migration Specialist · 2019", d:"Built the solution that moved about 200,000 cases from a legacy system into Pega in 3 hours on go-live day, reusable for later go-lives at ports across the country.", k:1},
+    {t:"CAAS-ESOMS, NCS Group, Singapore", tag:"Tech Lead · 2018", d:"Led a team of 8 through estimation, solution design, performance tuning, code review, UAT and deployments.", k:2}
   ];
   const posts = [
-    {t:"Your first version should embarrass you a little", d:"Why the smallest useful product beats the most impressive one.", date:"Nov 2026"},
-    {t:"Five interview questions that actually tell you something", d:"Skip the hypotheticals and ask about the last time it happened.", date:"Oct 2026"},
-    {t:"Roadmaps are promises about problems, not features", d:"How to write a plan that survives contact with reality.", date:"Sep 2026"}
+    {t:"Information Technology Architect, AI4Process", d:"Leading consulting teams through the design and delivery of Pega solutions. London, UK.", date:"2021 to now"},
+    {t:"Lead System Architect and Lead Consultant, Instellars", d:"Senior Pega Consultant, then Lead Consultant and LSA, in Singapore, India and Saudi Arabia. Clients included the Saudi Ministry of Justice, Saudi Customs, NCS Group and Mercedes-Benz R&D India.", date:"2017 to 2021"},
+    {t:"Pega PRPC Developer, Synechron", d:"Pega development for Asurion. Pune, India.", date:"2016 to 2017"},
+    {t:"Pega PRPC Developer, JPMorgan Chase", d:"Where I started with Pega. Mumbai, India.", date:"2013 to 2016"}
   ];
   const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
@@ -262,11 +267,11 @@ footer a:hover{text-decoration:underline}
     <span class="tag">${esc(p.tag)}</span><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p></article>`).join("");
 
   document.getElementById("posts").innerHTML = posts.map(p => `
-    <a class="post" href="#writing"><h3>${esc(p.t)}</h3><time>${esc(p.date)}</time><p>${esc(p.d)}</p></a>`).join("");
+    <div class="post"><h3>${esc(p.t)}</h3><time>${esc(p.date)}</time><p>${esc(p.d)}</p></div>`).join("");
 
   /* hero mark: a grid of tiles; the cells that spell the initials are filled */
-  const A = ["01110","10001","10001","11111","10001","10001","10001"];
-  const M = ["10001","11011","10101","10101","10001","10001","10001"];
+  const A = ["01110","10001","10000","10111","10001","10001","01110"];
+  const M = ["11111","00100","00100","00100","00100","00100","00100"];
   const mark = document.getElementById("mark");
   const drawMark = () => {
     const W = mark.clientWidth, H = mark.clientHeight; if (!W || !H) return;
@@ -299,7 +304,7 @@ footer a:hover{text-decoration:underline}
       form.reset();
       status.textContent = "Thanks, your message is on its way. I'll reply soon.";
     } catch (err) {
-      status.textContent = "That didn't go through. Please email hello@example.com instead.";
+      status.textContent = "That didn't go through. Please email gauravrtaneja@gmail.com instead.";
     }
   });
 }

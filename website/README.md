@@ -16,8 +16,8 @@ python3 -m http.server --directory website 8000
 ## Editing content
 
 All text lives in `index.html`. Projects and blog posts are the `projects` and `posts`
-arrays near the bottom of the file. Everything marked as sample content should be
-replaced with your own.
+arrays near the bottom of the file. Content should be
+kept up to date with your own details.
 
 ## Contact form
 
